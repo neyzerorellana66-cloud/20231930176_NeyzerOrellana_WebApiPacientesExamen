@@ -1,0 +1,6 @@
+@_20231930176_NeyzerOrellana_WebApiPacientesExamen_HostAddress = http://localhost:5281
+
+GET {{_20231930176_NeyzerOrellana_WebApiPacientesExamen_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
